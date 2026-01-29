@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/luke_ubuntu/sfml_project/build",
+  "command": "/usr/bin/c++  -I/home/luke_ubuntu/sfml_project/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/sfml_test.dir/src/sfml_test.cpp.o -c /home/luke_ubuntu/sfml_project/src/sfml_test.cpp",
+  "file": "/home/luke_ubuntu/sfml_project/src/sfml_test.cpp",
+  "output": "CMakeFiles/sfml_test.dir/src/sfml_test.cpp.o"
+},
+{
+  "directory": "/home/luke_ubuntu/sfml_project/build",
+  "command": "/usr/bin/c++  -I/home/luke_ubuntu/sfml_project/include -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/sfml_test.dir/src/test.cpp.o -c /home/luke_ubuntu/sfml_project/src/test.cpp",
+  "file": "/home/luke_ubuntu/sfml_project/src/test.cpp",
+  "output": "CMakeFiles/sfml_test.dir/src/test.cpp.o"
+}
+]
